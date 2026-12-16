@@ -4,7 +4,7 @@ A simple, interactive, and fun **Tic Tac Toe** game built using HTML, CSS, and J
 
 ## 🚀 Live Demo
 
-[Play Tic Tac Toe](YOUR_DEPLOYED_LINK_HERE)
+[Play Tic Tac Toe](https://mayank-tic-tac-toe.netlify.app/)
 
 ## ✨ Features
 
