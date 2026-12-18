@@ -4,7 +4,7 @@ A simple and interactive Counter Application built using **HTML, CSS, and Vanill
 
 ## 🚀 Live Demo
 
-[Add your deployed project link here]
+[[Add your deployed project link here](https://mayank-counter-app-18dec26.netlify.app/)]
 
 ## 📸 Preview
 
