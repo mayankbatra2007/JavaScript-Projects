@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Changer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="heading">Color Changer</h1>
+        <p class="description">
+           Click any color button to change the background.
+        </p>
+        <div class="color-container">
+            <button class="color-btn" data-color="red">Red</button>
+            <button class="color-btn" data-color="green">Green</button>
+            <button class="color-btn" data-color="blue">Blue</button>
+            <button class="color-btn" data-color="yellow">Yellow</button>
+            <button class="color-btn" data-color="purple">Purple</button>
+            <button class="color-btn" data-color="black">Black</button>
+        </div>
+        <div class="selected-container">
+            <p>Currently Selected Color:</p>
+            <h2 id="selected-color">Default</h2>
+        </div>
+        <button id="reset-btn">Reset Color</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

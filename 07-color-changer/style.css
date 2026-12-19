@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: background-color 0.3s ease;
+}
+
+.container {
+    background-color: white;
+
+    width: 90%;
+    max-width: 550px;
+
+    padding: 40px;
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.color-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.color-btn {
+    padding: 12px 22px;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    color: white;
+
+    transition: transform 0.2s ease;
+}
+
+.color-btn:hover {
+    transform: translateY(-3px);
+}
+
+.color-btn:nth-child(1) {
+    background-color: red;
+}
+
+.color-btn:nth-child(2) {
+    background-color: green;
+}
+
+.color-btn:nth-child(3) {
+    background-color: blue;
+}
+
+.color-btn:nth-child(4) {
+    background-color: #e6c900;
+    color: black;
+}
+
+.color-btn:nth-child(5) {
+    background-color: purple;
+}
+
+.color-btn:nth-child(6) {
+    background-color: black;
+}
+
+.selected-container {
+    margin-top: 35px;
+}
+
+.selected-container p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+#selected-color {
+    font-size: 24px;
+    color: #222;
+}
+
+#reset-btn {
+    margin-top: 25px;
+
+    padding: 12px 30px;
+
+    background-color: #333;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+#reset-btn:hover {
+    background-color: #555;
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .color-btn {
+        padding: 10px 16px;
+    }
+
+}
