@@ -6,7 +6,30 @@
 const heading = document.querySelector('#heading');
 const colorButtons = document.querySelectorAll('.color-btn');
 
-colorButtons[0].addEventListener("click", (event) => {
-    const selectedColor = event.target.dataset.color;
-    document.body.style.backgroundColor = selectedColor;
+const selectedColorText = document.querySelector('#selected-color');
+
+// colorButtons[0].addEventListener("click", (event) => {
+//     const selectedColor = event.target.dataset.color;
+//     document.body.style.backgroundColor = selectedColor;
+//     selecetdColorText.textContent = selectedColor;
+// });
+
+// for each to iterate over all color btns
+colorButtons.forEach((btn) => {
+    btn.addEventListener(("click"), (event) => {
+        const selectedColor = event.target.dataset.color;
+        document.body.style.backgroundColor = selectedColor;
+        selectedColorText.textContent = selectedColor;
+    });
+});
+
+// IMP** -> dataset	Access custom HTML attributes
+
+// reset btn
+// background color set to default
+// text also default
+const resetBtn = document.querySelector('#reset-btn');
+resetBtn.addEventListener(('click'), () => {
+    document.body.style.backgroundColor = '#f4f4f4';
+    selectedColorText.textContent = 'Default';
 });
