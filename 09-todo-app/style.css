@@ -1,0 +1,154 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.todo-container {
+    background-color: white;
+    width: 450px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* Input Section */
+.input-section {
+    display: flex;
+    gap: 10px;
+}
+
+#task-input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+#task-input:focus {
+    border-color: #3b82f6;
+}
+
+/* Buttons */
+button {
+    border: none;
+    padding: 12px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Add Button */
+#add-btn {
+    background-color: #2563eb;
+    color: white;
+}
+
+#add-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Task Information */
+.task-info {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    color: #475569;
+    font-size: 14px;
+}
+
+/* Task List */
+#task-list {
+    list-style: none;
+}
+
+/* Individual Task */
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f8fafc;
+    border-radius: 6px;
+}
+
+/* Pending Task */
+.pending {
+    color: #1e293b;
+}
+
+/* Completed Task */
+.completed {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+.complete-btn {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.complete-btn:hover {
+    background-color: darkgreen;
+}
+
+.delete-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Delete Button */
+.delete-btn {
+    background-color: #ef4444;
+    color: white;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+}
+
+/* Clear All Button */
+#clear-all-btn {
+    width: 100%;
+    margin-top: 15px;
+    background-color: #475569;
+    color: white;
+}
+
+#clear-all-btn:hover {
+    background-color: #334155;
+}
