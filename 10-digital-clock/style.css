@@ -1,0 +1,196 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Inter', sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #141e30, #243b55);
+
+    color: white;
+}
+
+/* Main Clock Container */
+.clock-container {
+    width: 90%;
+    max-width: 650px;
+
+    padding: 50px 30px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 20px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Main Heading */
+.clock-container h1 {
+    font-size: 36px;
+    font-weight: 800;
+
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 14px;
+
+    color: #b8c7d9;
+
+    margin-bottom: 40px;
+}
+
+/* Date Section */
+.date-section {
+    margin-bottom: 35px;
+}
+
+.date-section h2 {
+    font-size: 25px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+.date-section p {
+    font-size: 15px;
+
+    color: #b8c7d9;
+}
+
+/* Clock Display */
+.clock-display {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 65px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 40px;
+}
+
+/* Clock Separators */
+.separator {
+    color: #38bdf8;
+
+    animation: blink 1s infinite;
+}
+
+/* AM PM Styling */
+.ampm {
+    font-size: 18px;
+
+    color: #38bdf8;
+
+    margin-left: 10px;
+}
+
+/* Blinking Animation */
+@keyframes blink {
+
+    50% {
+        opacity: 0.3;
+    }
+
+}
+
+/* Format Button */
+#format-btn {
+    padding: 13px 25px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: white;
+
+    background: #0284c7;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Button Hover Effect */
+#format-btn:hover {
+    background: #0369a1;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 15px rgba(2, 132, 199, 0.4);
+}
+
+/* Button Click Effect */
+#format-btn:active {
+    transform: translateY(0);
+}
+
+/* Footer */
+.footer-text {
+    margin-top: 35px;
+
+    font-size: 12px;
+
+    color: #94a3b8;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .clock-container {
+        padding: 35px 15px;
+    }
+
+    .clock-container h1 {
+        font-size: 28px;
+    }
+
+    .clock-display {
+        font-size: 38px;
+
+        gap: 4px;
+    }
+
+    .ampm {
+        font-size: 13px;
+
+        margin-left: 4px;
+    }
+
+    .date-section h2 {
+        font-size: 21px;
+    }
+
+}

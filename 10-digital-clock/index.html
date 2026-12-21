@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="clock-container">
+        <h1>Digital Clock</h1>
+        <p class="subtitle">Your Current Local Time</p>
+        <!-- Current Day and Date -->
+        <div class="date-section">
+            <h2 id="day">Monday</h2>
+            <p id="date">21 December 2026</p>
+        </div>
+        <!-- Digital Clock Display -->
+        <div class="clock-display">
+            <span id="hours">09</span>
+            <span class="separator">:</span>
+            <span id="minutes">05</span>
+            <span class="separator">:</span>
+            <span id="seconds">07</span>
+            <span id="ampm" class="ampm">PM</span>
+        </div>
+        <!-- Time Format Toggle -->
+        <div class="format-section">
+            <button id="format-btn">
+                Switch to 24-Hour Format
+            </button>
+        </div>
+        <p class="footer-text">
+            Designed with HTML, CSS & JavaScript
+        </p>
+    </div>
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
